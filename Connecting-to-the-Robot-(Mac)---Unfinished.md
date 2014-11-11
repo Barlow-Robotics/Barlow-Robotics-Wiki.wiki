@@ -11,15 +11,15 @@ However, to connect to the wi-fi network, the computer needs a special IP addres
 
    First open system preferences. And open the Network preferences.
 
-![ ](http://imgur.com/eLEOXur)
+![ ](http://i.imgur.com/eLEOXur)
 
    On the left, there will be a panel with different network configurations that have been pre-configured.  Press the "+" button.  (I have a "Robautics" configuration already set up)
 
-![ ](http://imgur.com/uHm0FUO)
+![ ](http://i.imgur.com/uHm0FUO)
 
    When you press the "+" button, you're going to select "Wi-Fi" as the Interface, and name it whatever you want.
 
-![ ](http://imgur.com/H8ybOzR)
+![ ](http://i.imgur.com/H8ybOzR)
 
    Select the new configuration in the left panel, and click the "Advanced" button at the bottom right. Then select the "TCP/IP" tab in the "advanced" pane. You screen should look like this:
 
