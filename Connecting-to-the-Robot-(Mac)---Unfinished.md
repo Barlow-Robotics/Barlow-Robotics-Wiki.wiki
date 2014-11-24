@@ -5,7 +5,9 @@
 
 However, to connect to the wi-fi network, the computer needs a special IP address. The IP must start with "10." then the next two digits will the the first two digits of the team number, then a period and the last two digits of the team number. The last digit is an arbitrary number greater than 5.
 
-   For the Barlow team, the IP will be 10.45.72.8
+   For the Barlow team, the IP will be 10.45.72.__ (where the last number is 10-255)
+
+   There can be no duplicate IPs
 
    However, if you set your IP to 10.45.72.8, then you wouldn't be able to connect to the internet.  To get both the internet and be able to connect to the robot, you have to  set up a new Network profile in System Preferences. 
 
