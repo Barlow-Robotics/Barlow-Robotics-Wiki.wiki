@@ -1,4 +1,5 @@
 # Welcome
+## Department Resources
 | Programming     | Electrical     | Mechanical     | Design |
 |-----------------|----------------|----------------|--------|
 | [Programming Hub]([programming-hub])| [Electronics Hub]([electronics-hub])| [Mechanical Hub]([mechanical-hub) | [Design Hub]([design-hub]) |
