@@ -11,5 +11,5 @@ http://crosstheroadelectronics.com/VRM%20User%27s%20Guide.pdf
 roboRio
 https://decibel.ni.com/content/docs/DOC-30419
 
-General Overview:
-https://wpilib.screenstepslive.com/s/4485/m/13503/l/144968-2015-frc-control-system-hardware-overview
+2015 FRC Hub
+https://wpilib.screenstepslive.com/s/4485
