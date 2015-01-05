@@ -1,3 +1,2 @@
-Welcome to the Barlow Robotics Wiki!
+[2015 Control System Hub](https://github.com/Barlow-Robotics/Barlow-Robotics-Wiki/wiki/References-for-the-2015-Control-System)
 
-To get started, [check out our amazing registration guide](https://github.com/Barlow-Robotics/Barlow-Robotics-Wiki/wiki/Registering-for-the-Team)
