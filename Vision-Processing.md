@@ -1,3 +1,8 @@
 [Link to **2014** vision processing](http://wpilib.screenstepslive.com/s/3120/m/8731)
 
-Sample Code: WPILIB Java Development > Example Robot Project > 2015 Vision ____ Color > Finish
+Sample Code: 
+  1. Open Eclipse 
+  2. New Project
+  3. WPILIB Java Development 
+  4.2015 Vision ____ Color
+  5. Finish
