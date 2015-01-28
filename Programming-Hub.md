@@ -7,5 +7,3 @@
 [Setting up on Mac](https://github.com/Barlow-Robotics/Barlow-Robotics-Wiki/wiki/Connecting-to-the-Robot-%28Mac%29---Unfinished)
 
 [2015 Java Programming](https://wpilib.screenstepslive.com/s/4485/m/13809)
-
-Vision Processing Sample Code: WPILIB Java Development > Example Robot Project > 2015 Vision ____ Color > Finish
