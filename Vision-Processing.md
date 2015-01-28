@@ -4,5 +4,5 @@ Sample Code:
   1. Open Eclipse 
   2. New Project
   3. WPILIB Java Development 
-  4.2015 Vision ____ Color
+  4. 2015 Vision ____ Color
   5. Finish
